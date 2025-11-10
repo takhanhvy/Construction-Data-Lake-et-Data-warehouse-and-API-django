@@ -1,0 +1,15 @@
+{"transaction_id": "tx_0", "user_id": 0, "amount": 10, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_1", "user_id": 1, "amount": 11, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_2", "user_id": 2, "amount": 12, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_3", "user_id": 3, "amount": 13, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_4", "user_id": 4, "amount": 14, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_5", "user_id": 5, "amount": 15, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_6", "user_id": 6, "amount": 16, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_7", "user_id": 7, "amount": 17, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_8", "user_id": 8, "amount": 18, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_9", "user_id": 9, "amount": 19, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_10", "user_id": 10, "amount": 20, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_11", "user_id": 11, "amount": 21, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_12", "user_id": 12, "amount": 22, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_13", "user_id": 13, "amount": 23, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}
+{"transaction_id": "tx_14", "user_id": 14, "amount": 24, "payment_method": "card", "country": "FR", "timestamp": "2025-11-10T22:20:54.065917+00:00"}

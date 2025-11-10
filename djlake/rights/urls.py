@@ -1,0 +1,45 @@
+from django.urls import path
+from rest_framework.authtoken.views import obtain_auth_token
+
+from .views import (
+    AccessCheckView,
+    AccessRightListView,
+    AccessibleResourcesView,
+    BrowseResourceView,
+    DataRecordsView,
+    DataVersionView,
+    FullTextSearchView,
+    GrantAccessView,
+    HealthcheckView,
+    MetricsSpentView,
+    MetricsTopProductsView,
+    MetricsTotalsView,
+    ReplayAllView,
+    ReplayTransactionView,
+    ResourceAccessAuditView,
+    ResourceInventoryView,
+    RevokeAccessView,
+    TrainModelView,
+)
+
+urlpatterns = [
+    path("auth/token/", obtain_auth_token, name="api-token"),
+    path("health/", HealthcheckView.as_view(), name="api-health"),
+    path("rights/", AccessRightListView.as_view(), name="rights-list"),
+    path("rights/grant/", GrantAccessView.as_view(), name="rights-grant"),
+    path("rights/revoke/", RevokeAccessView.as_view(), name="rights-revoke"),
+    path("access/check/", AccessCheckView.as_view(), name="rights-check"),
+    path("resources/", AccessibleResourcesView.as_view(), name="resources-list"),
+    path("resources/all/", ResourceInventoryView.as_view(), name="resources-all"),
+    path("resources/<path:resource_path>/", BrowseResourceView.as_view(), name="resources-browse"),
+    path("audit/access/", ResourceAccessAuditView.as_view(), name="audit-access"),
+    path("data/<path:resource_path>/records/", DataRecordsView.as_view(), name="data-records"),
+    path("data/<path:resource_path>/version/", DataVersionView.as_view(), name="data-version"),
+    path("data/<path:resource_path>/metrics/last5min/", MetricsSpentView.as_view(), name="metrics-last5"),
+    path("data/<path:resource_path>/metrics/total-per-user/", MetricsTotalsView.as_view(), name="metrics-total-user"),
+    path("data/<path:resource_path>/metrics/top-products/", MetricsTopProductsView.as_view(), name="metrics-top-products"),
+    path("search/full-text/", FullTextSearchView.as_view(), name="search-full-text"),
+    path("rpc/train-model/", TrainModelView.as_view(), name="rpc-train-model"),
+    path("replay/transaction/", ReplayTransactionView.as_view(), name="replay-transaction"),
+    path("replay/all/", ReplayAllView.as_view(), name="replay-all"),
+]
